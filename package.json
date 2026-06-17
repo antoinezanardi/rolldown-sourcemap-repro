@@ -1,0 +1,12 @@
+{
+  "name": "rolldown-sourcemap-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rolldown -c rolldown.config.js",
+    "build:workaround": "rolldown -c rolldown.config.workaround.js"
+  },
+  "devDependencies": {
+    "rolldown": "1.1.1"
+  }
+}
